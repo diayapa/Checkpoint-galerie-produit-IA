@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Produits - Thème Adaptatif</title>
+    <!-- Chargement de Tailwind CSS pour des classes utilitaires rapides et une esthétique moderne -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lier le fichier CSS externe pour le style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Bouton de bascule de thème (Positionné en haut à droite) -->
+    <div class="fixed top-4 right-4 z-50">
+        <button id="theme-toggle" class="p-3 rounded-full shadow-lg font-medium flex items-center">
+            <!-- Icône Soleil pour le thème clair / Icône Lune pour le thème sombre -->
+            <svg id="sun-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <svg id="moon-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+            <span class="ml-2" id="toggle-text">Thème Sombre</span>
+        </button>
+    </div>
+
+    <header class="text-center mb-12 mt-10 md:mt-20 max-w-2xl">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Notre Collection Exclusive</h1>
+        <p class="text-xl md:text-2xl text-gray-500 dark:text-gray-400 transition-colors duration-500">
+            Découvrez nos produits phares avec des animations fluides.
+        </p>
+    </header>
+
+    <!-- Grille de la Galerie de Produits -->
+    <main class="product-grid">
+        
+        <!-- Carte Produit 1 -->
+        <div class="product-card fade-in-card p-6 md:p-8 rounded-xl shadow-md cursor-pointer">
+            <img src="/image produit/Mercedes Benz.jpg" 
+                 alt="Image Mercedes" 
+                 class="rounded-lg mb-4 w-full h-auto object-cover border border-gray-200 dark:border-gray-600 transition-colors duration-500"
+                 onerror="this.onerror=null;this.src='https://placehold.co/400x250/99e699/000000?text=Produit+1';"
+            >
+            <h2 class="text-2xl font-bold mb-2 transition-colors duration-500">Mercedes Benz</h2>
+            <p class="text-sm var(--text-secondary) mb-4 transition-colors duration-500">
+                Le dispositif le plus innovant avec une autonomie record et une conception minimaliste.
+            </p>
+            <div class="flex justify-between items-center">
+                <span class="text-3xl font-extrabold text-accent-color transition-colors duration-500">100.000.000FCFA</span>
+                <button class="btn-accent text-white font-semibold py-2 px-5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
+                    Acheter
+                </button>
+            </div>
+        </div>
+
+        <!-- Carte Produit 2 -->
+        <div class="product-card fade-in-card p-6 md:p-8 rounded-xl shadow-md cursor-pointer">
+            <img src="/image produit/Audi SS.png" 
+                 alt="Image AUDI SS" 
+                 class="rounded-lg mb-4 w-full h-auto object-cover border border-gray-200 dark:border-gray-600 transition-colors duration-500"
+                 onerror="this.onerror=null;this.src='https://placehold.co/400x250/80e0ff/000000?text=Produit+2';"
+            >
+            <h2 class="text-2xl font-bold mb-2 transition-colors duration-500">Beta Audi ZS</h2>
+            <p class="text-sm var(--text-secondary) mb-4 transition-colors duration-500">
+                Une expérience sonore immersive grâce à notre technologie audio brevetée.
+            </p>
+            <div class="flex justify-between items-center">
+                <span class="text-3xl font-extrabold text-accent-color transition-colors duration-500">80.000.000FCFA</span>
+                <button class="btn-accent text-white font-semibold py-2 px-5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
+                    Acheter
+                </button>
+            </div>
+        </div>
+
+        <!-- Carte Produit 3 -->
+        <div class="product-card fade-in-card p-6 md:p-8 rounded-xl shadow-md cursor-pointer">
+            <img src="/image produit/image AUDI.webp" 
+                 alt="Image Audi Q6" 
+                 class="rounded-lg mb-4 w-full h-auto object-cover border border-gray-200 dark:border-gray-600 transition-colors duration-500"
+                 onerror="this.onerror=null;this.src='https://placehold.co/400x250/ff9999/000000?text=Produit+3';"
+            >
+            <h2 class="text-2xl font-bold mb-2 transition-colors duration-500">Audi Q6 2024</h2>
+            <p class="text-sm var(--text-secondary) mb-4 transition-colors duration-500">
+                Conduisez votre véhicule à la vitesse de l'éclair avec le chargeur universel.
+            </p>
+            <div class="flex justify-between items-center">
+                <span class="text-3xl font-extrabold text-accent-color transition-colors duration-500">50.000.000FCFA</span>
+                <button class="btn-accent text-white font-semibold py-2 px-5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
+                    Acheter
+                </button>
+            </div>
+        </div>
+        
+    </main>
+    
+    <!-- Lier le fichier JavaScript externe pour la logique -->
+    <script src="script.js"></script>
+</body>
+</html>
